@@ -1,23 +1,23 @@
 class CcStatuslineRs < Formula
     desc "An opinionated ANSI statusline for Claude Code"
     homepage ""
-    version "0.7.1"
+    version "0.8.0"
     license "Apache-2.0"
     if OS.mac? && Hardware::CPU.arm?
-        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.7.1/cc-statusline-rs-aarch64-apple-darwin.tar.gz"
-        sha256 "f2333815090a8c07d6f3d45619b9008a2b0cd8b0b7e32df8d04fafddb1cef355"
+        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.8.0/cc-statusline-rs-aarch64-apple-darwin.tar.gz"
+        sha256 "4a74d94e2f258748f0657e7ed97922c0c14b717a67afc5eafe66fda1fc0ddfe6"
     end
     if OS.linux? && Hardware::CPU.arm?
-        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.7.1/cc-statusline-rs-aarch64-unknown-linux-gnu.tar.gz"
-        sha256 "1836a57e330bb395ef487bed3cb95aef0a4a486d01c50198439ab18eb9c39644"
+        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.8.0/cc-statusline-rs-aarch64-unknown-linux-gnu.tar.gz"
+        sha256 "e6b2c0fc3d84a29e5ee69494497d7d0eef7cbe3992fca9aca163d21283866f2a"
     end
     if OS.mac? && Hardware::CPU.intel?
-        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.7.1/cc-statusline-rs-x86_64-apple-darwin.tar.gz"
-        sha256 "f367b6e76455fc82d1c8e72a6b738828ac3f4d34a703189c4ca5ed21fcc62d2f"
+        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.8.0/cc-statusline-rs-x86_64-apple-darwin.tar.gz"
+        sha256 "fde2d60a9b5d61074d50d520773bcdf6737333024706942765a797abc3b33d67"
     end
     if OS.linux? && Hardware::CPU.intel?
-        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.7.1/cc-statusline-rs-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "240a1bef6475a949bdeedef69c6f89a061d752df8c3a0f2ba02386fdc327105d"
+        url    "https://github.com/ceejbot/cc-statusline-rs/releases/download/v0.8.0/cc-statusline-rs-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "43e51b3e32396416a01ddb52336a8061741a4bf65d3f2b5f47e21d1de8ed9e88"
     end
 
     def install
