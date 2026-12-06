@@ -1,24 +1,27 @@
 class Tale < Formula
     desc "A tail-compatible tool for pretty-printing ndjson files, especially logs."
-    homepage "https://github.com/ceejbot/tale"
-    version "0.3.2"
+    homepage ""
+    version "0.4.0"
     license "Parity-7.0.0"
-    if OS.mac? && Hardware::CPU.arm?
-        url    "https://github.com/ceejbot/tale/releases/download/v0.3.2/tale-aarch64-apple-darwin.tar.gz"
-        sha256 "707007325fb7578d907f2ceed31b6637a9380607ca47de6fef96fac1f792f30f"
+    if OS.linux? && Hardware::CPU.arm?
+        url    "https://github.com/ceejbot/tale/releases/download/v0.4.0/tale-aarch64-unknown-linux-gnu.tar.gz"
+        sha256 "8fd713d6ccb7c777a8da9a11d996862d3d3bc913722b0b43a746e0921f1a7e2b"
     end
     if OS.linux? && Hardware::CPU.intel?
-        url    "https://github.com/ceejbot/tale/releases/download/v0.3.2/tale-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "6b1cce1d533def8dd1bb3badf55d214f21fc988e0c6bc9d50ad66bfc34836ed6"
+        url    "https://github.com/ceejbot/tale/releases/download/v0.4.0/tale-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "0198c708c958ce0733ccefc3a1604220034b9333c8a3ef123800375fa1802de2"
+    end
+    if OS.mac? && Hardware::CPU.arm?
+        url    "https://github.com/ceejbot/tale/releases/download/v0.4.0/tale-aarch64-apple-darwin.tar.gz"
+        sha256 "c59a8492457e15f32adc190da147b2c6de1380a2403f241845e3ce2e3c785c84"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+        url    "https://github.com/ceejbot/tale/releases/download/v0.4.0/tale-x86_64-apple-darwin.tar.gz"
+        sha256 "bee6e2aac083b3117be0521972f618cb4459095b65ad685a40872090a21e9224"
     end
 
     def install
-        if OS.mac? && Hardware::CPU.arm?
-            bin.install "tale"
-        end
-        if OS.linux? && Hardware::CPU.intel?
-            bin.install "tale"
-        end
+        bin.install "tale"
 
         doc_files = Dir["README.*", "readme.*", "LICENSE", "LICENSE.*", "CHANGELOG.*"]
         leftover_contents = Dir["*"] - doc_files
